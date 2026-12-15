@@ -8,11 +8,11 @@ const disponible = true
 
 //Paso 02 - Ficha
 
-console.log(`Nombre Producto :  ${nombre} \n Precio : $${precio} \n Stock: ${stock} und's `)
+console.log(`Nombre Producto :  ${nombre} Precio : $${precio} Stock: ${stock} und's `)
 
 //Paso 03 - Tipos
 
-console.log(`typeof nombre : ${typeof(nombre)} \n typeof precio : ${typeof(precio)} \n typeof disponible : ${typeof(disponible)}`)
+console.log(`typeof nombre : ${typeof(nombre)} typeof precio : ${typeof(precio)}  typeof disponible : ${typeof(disponible)}`)
 
 //Paso 04 - La Cuenta
 
@@ -22,7 +22,7 @@ let subtotal = precio * cantidad
 let iva = Math.round(subtotal * 0.19)
 let total = subtotal + iva
 
-console.log(`Subtotal : $${subtotal} \n IVA: $${iva} \n Total : ${total}`)
+console.log(`Subtotal : $${subtotal} IVA: $${iva}  Total : ${total}`)
 
 //Paso 05 - Actualizar Stock
 
@@ -74,6 +74,8 @@ console.log(`"5" + 3 -> ${suma}`)
 console.log(`"5" * 3 -> ${multi}`)
 
 console.log(`8500 === "8500" -> ${igual}`)
+
+
 
 
 
